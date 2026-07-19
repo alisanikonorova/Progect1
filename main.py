@@ -80,3 +80,4 @@ try:
     print('Full {}ed text copied to clipboard.'.format(mode))
 except:
     pass  # Если pyperclip не установлена, ничего не делаем.
+print("End")
